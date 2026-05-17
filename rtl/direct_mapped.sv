@@ -1,9 +1,4 @@
-// Direct Mapped Cache Implementation
-//Design a direct mapped cache from the below specifications
-//Blocks = 256
-//Physical Address = 16 – bit
-//Words Per Block = 4
-//Word Size = 4 Bytes
+// Direct Mapped Cache Design
 module DirectMappedCache #(
     parameter ADDR_WIDTH = 16,
     parameter DATA_WIDTH = 32,

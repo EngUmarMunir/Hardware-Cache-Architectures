@@ -1,10 +1,4 @@
-// Full Associative Cache Implementation
-//Design a fully associative cache from the below specifications
-//Blocks = 1
-//Associativity = 256
-//Physical Address = 16 – bit
-//Words Per Block = 4
-//Word Size = 4 Bytes
+// Full Associative Cache Design
 module FullAssociativeCache #(
     parameter ADDR_WIDTH = 16,
     parameter DATA_WIDTH = 32,
